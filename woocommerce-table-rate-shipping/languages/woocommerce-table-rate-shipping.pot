@@ -1,0 +1,711 @@
+# Copyright (C) 2026 WooCommerce
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Table Rate Shipping 3.7.6\n"
+"Report-Msgid-Bugs-To: "
+"https://wordpress.org/support/plugin/woocommerce-table-rate-shipping\n"
+"POT-Creation-Date: 2026-11-17 13:12:46+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: node-wp-i18n 1.2.7\n"
+
+#: includes/functions-admin.php:141 includes/functions-admin.php:144
+#: includes/functions-admin.php:147 includes/functions-admin.php:150
+msgid "0"
+msgstr ""
+
+#: includes/class-helpers.php:83
+msgid "Max condition can't be less than Min."
+msgstr ""
+
+#: includes/class-helpers.php:121
+#. translators: %d is row ID.
+msgid "Max value is overlapping with min value from row %d."
+msgstr ""
+
+#: includes/class-helpers.php:123
+#. translators: %d is row ID.
+msgid "Min value is overlapping with max value from row %d."
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:47
+#: includes/class-shipping-rates-importer.php:50
+msgid "Unauthorized."
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:53
+msgid "Invalid nonce verification."
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:61
+msgid "No table rates found for this instance."
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:127
+msgid "WooCommerce Table Rates"
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:128
+msgid "Import WooCommerce Table Rates."
+msgstr ""
+
+#: includes/class-shipping-rates-import-export.php:140
+msgid "Import WooCommerce shipping settings"
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:42
+msgid "WooCommerce must be active to import table rates."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:57
+msgid "The instance ID is required to process the import."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:63
+msgid "The instance ID does not belong to a Table Rate shipping method."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:195
+msgid "Cannot read the uploaded file."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:205
+msgid "Error opening the CSV file."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:214
+msgid "CSV file appears to be empty or invalid."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:270
+msgid "No valid table rates found in the CSV file."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:294
+msgid "Shipping table rates imported successfully."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:296
+msgid "Go back to instance settings"
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:310
+msgid "Import WooCommerce shipping rates from a CSV file."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:311
+msgid "This tool allows you to import WooCommerce Table Rates entries."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:318
+msgid "Choose a CSV file from your computer:"
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:323
+msgid "Maximum size:"
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:328
+msgid "Override Table Rates entries?"
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:332
+msgid "Replace existing Table Rates with imported data."
+msgstr ""
+
+#: includes/class-shipping-rates-importer.php:340
+msgid "Continue"
+msgstr ""
+
+#: includes/class-store-api-extension.php:94
+msgid "Abort messages from Table Rate Shipping."
+msgstr ""
+
+#: includes/class-store-api-extension.php:100
+msgid "Current package hashes."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate-privacy.php:24
+#: includes/class-wc-shipping-table-rate.php:129
+msgid "Table rates"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate-privacy.php:32
+#. translators: %s is privacy page link.
+msgid ""
+"By using this extension, you may be storing personal data or sharing data "
+"with an external service. <a href=\"%s\" target=\"_blank\">Learn more about "
+"how this works, including what you may want to include in your privacy "
+"policy.</a>"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:130
+msgid "Table rates are dynamic rates based on a number of cart conditions."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:242
+msgid "<b>Per Item</b>: Individual Calculation for Each Product"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:244
+msgid ""
+"Processes each cart item individually, querying shipping rates based on "
+"single item price, weight, and shipping class."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:245
+msgid ""
+"Calculates base cost by adding flat rate, weight-based charges, and "
+"percentage of item price."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:246
+msgid ""
+"Multiplies the calculated cost by item quantity and adds any per-item "
+"handling fee."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:247
+msgid "Enforces minimum and maximum cost limits per item if configured."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:248
+msgid ""
+"Adds order handling fee and applies order-level maximum shipping cost if "
+"needed."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:249
+#: includes/class-wc-shipping-table-rate.php:260
+msgid ""
+"Creates a shipping rate option with per-item tax calculation for display at "
+"checkout."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:253
+msgid "<b>Per Line Item</b>: Calculation Based on Product Lines"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:255
+msgid ""
+"Processes each product line (same product, regardless of quantity) as a "
+"unit."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:256
+msgid ""
+"Queries rates using the total line price, combined weight, and quantity of "
+"each product line."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:257
+msgid ""
+"Calculates cost by adding flat rate, per-item charge (multiplied by "
+"quantity), weight-based rate, and percentage of line price."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:258
+msgid ""
+"Adds per-line handling fee and enforces minimum/maximum cost limits for "
+"each line."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:259
+msgid ""
+"Combines all line costs with order handling fee and applies order-level "
+"maximum if configured."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:264
+msgid "<b>Per Shipping Class</b>: Group-Based Calculation"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:266
+msgid ""
+"Groups all products by their shipping class, calculating combined totals "
+"for each group."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:267
+msgid ""
+"Queries all shipping rates and matches them against each shipping class "
+"group."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:268
+msgid ""
+"For each matching rate, calculates cost by adding flat rate, per-item "
+"charges, weight-based rates, and percentage of group price."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:269
+msgid ""
+"Applies handling fee and enforces minimum/maximum cost limits for each "
+"shipping class group."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:270
+msgid ""
+"Combines all shipping class costs, adds order handling fee, and applies "
+"order-level maximum if needed."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:271
+msgid ""
+"Creates a single shipping rate option with the total cost for display at "
+"checkout."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:275
+msgid "<b>Per Order</b>: Single Calculation for Entire Order"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:277
+msgid ""
+"Combines all items into a single calculation, treating the entire order as "
+"one unit."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:278
+msgid "Determines the predominant shipping class for the order."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:279
+msgid ""
+"Queries rates based on total order price, combined weight, and total item "
+"count."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:280
+msgid ""
+"For each matching rate, calculates cost by adding flat rate, per-item "
+"charges (multiplied by total items), weight-based rates, and percentage of "
+"order price."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:281
+msgid ""
+"Adds order handling fee and applies minimum/maximum cost limits at the "
+"order level."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:282
+msgid "Creates a shipping rate option with the final cost for display at checkout."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:283
+msgid ""
+"Supports multiple shipping options if multiple rates match and don't have "
+"priority set."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:298
+msgid "How it works:"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:351
+msgid "Method Title"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:354
+msgid "This controls the title which the user sees during checkout."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:355
+msgid "Table Rate"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:358
+msgid "Tax Status"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:364
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:365
+#: includes/functions-admin.php:119
+msgid "None"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:369
+msgid "Tax included in shipping costs"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:376
+msgid "Yes, I will enter costs below inclusive of tax"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:377
+msgid "No, I will enter costs below exclusive of tax"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:381
+msgid "Handling Fee"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:384
+#. translators: %s is amount example.
+msgid ""
+"Enter an amount, e.g. %s. Leave blank to disable. This cost is applied once "
+"for the order as a whole."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:386
+#: includes/class-wc-shipping-table-rate.php:393
+#: includes/class-wc-shipping-table-rate.php:421
+#: includes/class-wc-shipping-table-rate.php:429
+#: includes/class-wc-shipping-table-rate.php:437
+#: includes/functions-admin.php:130
+msgid "n/a"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:389
+msgid "Maximum Shipping Cost"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:391
+msgid ""
+"Maximum cost that the customer will pay after all the shipping rules have "
+"been applied. If the shipping cost calculated is bigger than this value, "
+"this cost will be the one shown."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:396
+msgid "Rates"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:398
+msgid "This is where you define your table rates which are applied to an order."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:402
+msgid "Calculation Type"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:408
+msgid "Per order"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:409
+msgid "Calculated rates per item"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:410
+msgid "Calculated rates per line item"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:411
+msgid "Calculated rates per shipping class"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:415
+msgid "Handling Fee Per [item]"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:419
+#. translators: %1$s is amount example.
+msgid ""
+"Handling fee. Enter an amount, e.g. %1$s, or a percentage, e.g. 5%%. Leave "
+"blank to disable. Applied based on the \"Calculation Type\" chosen below."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:424
+msgid "Minimum Cost Per [item]"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:427
+msgid ""
+"Minimum cost for this shipping method (optional). If the cost is lower, "
+"this minimum cost will be enforced."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:432
+msgid "Maximum Cost Per [item]"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:435
+msgid ""
+"Maximum cost for this shipping method (optional). If the cost is higher, "
+"this maximum cost will be enforced."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:440
+msgid "Discounts in Min-Max"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:441
+msgid "Use discounted price when comparing Min-Max Price Conditions."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:443
+msgid ""
+"When comparing Min-Max Price Condition for rate in Table Rates, set if "
+"discounted or non-discounted price should be used."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:448
+msgid "Taxes in Min-Max"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:449
+msgid "Use price with tax when comparing Min-Max Price Conditions."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:451
+msgid ""
+"When comparing Min-Max Price Condition for rate in Table Rates, set if "
+"price with taxes or without taxes should be used."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:493
+msgid ""
+"You have overlapping shipping rates defined, which may offer multiple "
+"options for the same criteria at checkout. If this is not your intention "
+"please review and adjust your rates and verify it on the cart/checkout "
+"pages."
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:521
+msgid "Table Rates"
+msgstr ""
+
+#: includes/class-wc-shipping-table-rate.php:528
+msgid "Class Priorities"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:177
+msgid "View Documentation"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:177
+msgid "Docs"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:186
+msgid "Visit Premium Customer Support Forum"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:186
+msgid "Premium Support"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:206
+msgid "Order"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:207
+msgid "Item"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:208
+msgid "Line Item"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:209
+#: includes/functions-admin.php:178
+msgid "Class"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:210
+msgid "Delete the selected rates?"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:211
+msgid "Duplicate the selected rates?"
+msgstr ""
+
+#: includes/class-wc-table-rate-shipping.php:304
+#. translators: %s: WooCommerce link
+msgid "WooCommerce Table Rate Shipping requires %s to be installed and active."
+msgstr ""
+
+#: includes/functions-admin.php:37
+msgid "Define your table rates here in order of priority."
+msgstr ""
+
+#: includes/functions-admin.php:44
+msgid "Shipping Class"
+msgstr ""
+
+#: includes/functions-admin.php:45
+msgid "Shipping class this rate applies to."
+msgstr ""
+
+#: includes/functions-admin.php:49
+msgid "Condition"
+msgstr ""
+
+#: includes/functions-admin.php:50
+msgid "Condition vs. destination"
+msgstr ""
+
+#: includes/functions-admin.php:53
+msgid "Min&ndash;Max"
+msgstr ""
+
+#: includes/functions-admin.php:54
+msgid "Bottom and top range for the selected condition. "
+msgstr ""
+
+#: includes/functions-admin.php:57
+msgid "Break"
+msgstr ""
+
+#: includes/functions-admin.php:58
+msgid ""
+"Break at this point. For per-order rates, no rates other than this will be "
+"offered. For calculated rates, this will stop any further rates being "
+"matched."
+msgstr ""
+
+#: includes/functions-admin.php:61
+msgid "Abort"
+msgstr ""
+
+#: includes/functions-admin.php:62
+msgid ""
+"Enable this option to disable all rates/this shipping method if this row "
+"matches any item/line/class being quoted."
+msgstr ""
+
+#: includes/functions-admin.php:65
+msgid "Cost"
+msgstr ""
+
+#: includes/functions-admin.php:66
+msgid "Cost for shipping the order."
+msgstr ""
+
+#: includes/functions-admin.php:69
+msgid "Cost per qty"
+msgstr ""
+
+#: includes/functions-admin.php:70
+msgid "Cost per item."
+msgstr ""
+
+#: includes/functions-admin.php:73
+msgid "cost"
+msgstr ""
+
+#: includes/functions-admin.php:74
+msgid "Cost per weight unit."
+msgstr ""
+
+#: includes/functions-admin.php:77
+msgid "% cost"
+msgstr ""
+
+#: includes/functions-admin.php:78
+msgid "Percentage of total to charge."
+msgstr ""
+
+#: includes/functions-admin.php:80
+msgid "Label"
+msgstr ""
+
+#: includes/functions-admin.php:81
+msgid "Label for the shipping method which the user will be presented. "
+msgstr ""
+
+#: includes/functions-admin.php:88
+msgid "Add Shipping Rate"
+msgstr ""
+
+#: includes/functions-admin.php:89
+msgid "Export Rates (CSV)"
+msgstr ""
+
+#: includes/functions-admin.php:90
+msgid "Import Rates"
+msgstr ""
+
+#: includes/functions-admin.php:92
+msgid "Duplicate selected rows"
+msgstr ""
+
+#: includes/functions-admin.php:92
+msgid "Delete selected rows"
+msgstr ""
+
+#: includes/functions-admin.php:109
+msgid "Any class"
+msgstr ""
+
+#: includes/functions-admin.php:110
+msgid "No class"
+msgstr ""
+
+#: includes/functions-admin.php:120
+msgid "Price"
+msgstr ""
+
+#: includes/functions-admin.php:121
+msgid "Weight"
+msgstr ""
+
+#: includes/functions-admin.php:122
+msgid "Volume"
+msgstr ""
+
+#: includes/functions-admin.php:123
+msgid "Item count"
+msgstr ""
+
+#: includes/functions-admin.php:125
+msgid "Item count (same class)"
+msgstr ""
+
+#: includes/functions-admin.php:138
+msgid "Optional abort reason text"
+msgstr ""
+
+#: includes/functions-admin.php:171
+msgid "No shipping classes exist - you can ignore this option :)"
+msgstr ""
+
+#: includes/functions-admin.php:179
+msgid "Priority"
+msgstr ""
+
+#: includes/functions-admin.php:187
+msgid ""
+"When calculating shipping, the cart contents will be <strong>searched for "
+"all shipping classes</strong>. If all product shipping classes are "
+"<strong>identical</strong>, the corresponding class will be "
+"used.<br/><strong>If there are a mix of classes</strong> then the class "
+"with the <strong>lowest number priority</strong> (defined above) will be "
+"used."
+msgstr ""
+
+#: includes/functions-admin.php:195
+msgid "Default"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "WooCommerce Table Rate Shipping"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid "https://woocommerce.com/products/table-rate-shipping/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Table rate shipping lets you define rates depending on location vs shipping "
+"class, price, weight, or item count."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "WooCommerce"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://woocommerce.com/"
+msgstr ""

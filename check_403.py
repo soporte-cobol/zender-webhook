@@ -1,0 +1,1 @@
+"with open('app.py', 'r', encoding='utf-8') as f:\n    code = f.read()\n\npos = code.find('@app.route(\'/diagnostico\'')\nif pos != -1:\n    print(code[pos:pos+500])\nelse:\n    print('Route not found')"

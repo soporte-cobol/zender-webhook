@@ -237,6 +237,7 @@ def init_db():
 
 
 def db_conn():
+    app.logger.info('DEBUG: Abriendo conexión DB')
     connection = sqlite3.connect(DB_PATH)
     connection.row_factory = sqlite3.Row
     return connection
@@ -1006,6 +1007,7 @@ def require_uno(hint=None):
 
 
 def wc_request(method, path, params=None, payload=None):
+    app.logger.info('DEBUG: Llamando WC: %s %s', method, path)
     require_wc()
     url = f"{WC_BASE_URL}/wp-json/{WC_API_VERSION}/{path.lstrip('/')}"
     request_params = dict(params or {})
@@ -2439,6 +2441,7 @@ def process_event_async(payload_type, payload_data, event_key):
 @app.route('/', methods=['GET', 'POST'])
 @app.route('/zender-webhook', methods=['GET', 'POST'])
 def zender_webhook():
+    app.logger.info('DEBUG: Zender webhook entrada: %s', request.method)
     if request.method == 'GET':
         if prefers_html_response():
             return render_status_page(
