@@ -1531,7 +1531,7 @@ def call_gemini_api(prompt):
         return None
     
     # Usamos Gemini 2.5 Flash (el modelo estable para tu cuenta)
-    url = f"https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent?key={GEMINI_API_KEY}"
     headers = {'Content-Type': 'application/json'}
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -2164,7 +2164,7 @@ def process_wc_product_event(topic_text, payload):
     
     if GEMINI_API_KEY:
         try:
-            model = genai.GenerativeModel('gemini-1.0-pro')
+            model = genai.GenerativeModel('gemini-1.5-pro')
             prompt = f"Genera 5 sinónimos o formas comunes y cortas en que un cliente de Colombia buscaría este producto por WhatsApp. Producto: '{name}'. Responde ÚNICAMENTE con una lista de palabras separadas por comas, sin comillas ni texto extra."
             response = model.generate_content(prompt)
             ai_aliases = [clean(a) for a in response.text.split(',')]
